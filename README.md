@@ -7,3 +7,7 @@ Spin the machine, drag the slider to pull 18 parts apart, tap any part to learn 
 ORSO is an original concept product made for this demo. It is not a real brand, and the specifications are illustrative.
 
 Built with three.js by Nadiv A. Available for custom 3D product viewers on Upwork.
+
+
+---
+© 2026 Flow Stack (Nadiv Anil). All rights reserved. See [LICENSE](LICENSE).
